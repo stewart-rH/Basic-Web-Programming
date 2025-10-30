@@ -1,0 +1,39 @@
+.quiz1 {
+    position: relative;
+    text-align: center;
+    top: -100px;
+}
+.quiz2 {
+    position: relative;
+    text-align: center;
+    top: 0px;
+}
+.container1 {
+  top: -75px;
+  position: relative;
+}
+.container2 {
+  top: 25px;
+  position: relative;
+}
+.container3{
+    top: 225px;
+  position: relative;
+}
+.center{
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+body {
+background-image: url(https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTExL3Jhd3BpeGVsX29mZmljZV8zMF9hYnN0cmFjdF9ncmFkaWVudF93aGl0ZV9iYWNrZ3JvdW5kX3ZlY3Rvcl9wcl9kZGY3ZTJiNC0wMjU3LTRjMTUtOWFjNS0xMmQwZTA0N2E4MWYuanBn.jpg);
+}
+h1 {
+  color: rgb(0, 90, 234);
+}
+h4 {
+  color: rgb(211, 0, 0);
+}
